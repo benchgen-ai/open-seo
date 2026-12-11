@@ -48,6 +48,7 @@ import { getRankTrackerTool } from "@/server/mcp/tools/get-rank-tracker";
 import { removeRankTrackingKeywordsTool } from "@/server/mcp/tools/remove-rank-tracking-keywords";
 import { pinRankTrackingKeywordsTool } from "@/server/mcp/tools/pin-rank-tracking-keywords";
 import { runRankTrackerTool } from "@/server/mcp/tools/run-rank-tracker";
+import { importRankPositionsTool } from "@/server/mcp/tools/import-rank-positions";
 import { setRankTrackerScheduleTool } from "@/server/mcp/tools/set-rank-tracker-schedule";
 import { searchSerpLocationsTool } from "@/server/mcp/tools/search-serp-locations";
 import { getSerpResultsTool } from "@/server/mcp/tools/get-serp-results";
@@ -340,6 +341,7 @@ export function registerOpenSeoTools(
   register(pinRankTrackingKeywordsTool);
   register(estimateRankTrackerCostTool);
   register(runRankTrackerTool);
+  register(importRankPositionsTool);
   register(setRankTrackerScheduleTool);
   register(archiveRankTrackerTool);
   register(getRankedKeywordsTool);
